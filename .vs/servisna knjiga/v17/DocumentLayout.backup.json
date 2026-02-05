@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\prikaz servisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\prikaz servisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\prikaz servisa.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\prikaz servisa.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\statistika status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\statistika status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\prikaz servisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\prikaz servisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\unos servisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\unos servisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\unos servisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\unos servisa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\glavna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\glavna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\glavna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\glavna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\servis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\servis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\statistika status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\statistika status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\prikaz servisa.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\prikaz servisa.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|c:\\users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE5ECAB-B405-424E-B561-862C607742C2}|servisna knjiga\\servisna knjiga.csproj|solutionrelative:servisna knjiga\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Unos servisa.cs",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Unos servisa.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Unos servisa.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Unos servisa.cs",
+              "RelativeToolTip": "servisna knjiga\\Unos servisa.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAWwDsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T19:03:05.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Unos servisa.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Unos servisa.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Unos servisa.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Unos servisa.cs [Design]",
+              "RelativeToolTip": "servisna knjiga\\Unos servisa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:56:49.49Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Prikaz servisa.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Prikaz servisa.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Prikaz servisa.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Prikaz servisa.cs [Design]",
+              "RelativeToolTip": "servisna knjiga\\Prikaz servisa.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:33:03.198Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Glavna.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Glavna.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Glavna.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Glavna.cs [Design]",
+              "RelativeToolTip": "servisna knjiga\\Glavna.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:41:17.206Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Glavna.cs",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Glavna.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Glavna.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Glavna.cs",
+              "RelativeToolTip": "servisna knjiga\\Glavna.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAjwCcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:42:53.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Statistika status.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Statistika status.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Statistika status.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Statistika status.cs [Design]",
+              "RelativeToolTip": "servisna knjiga\\Statistika status.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:37:07.895Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Prikaz servisa.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Prikaz servisa.Designer.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Prikaz servisa.Designer.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Prikaz servisa.Designer.cs",
+              "RelativeToolTip": "servisna knjiga\\Prikaz servisa.Designer.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAIAwwDAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:04:30.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Prikaz servisa.cs",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Prikaz servisa.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Prikaz servisa.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Prikaz servisa.cs",
+              "RelativeToolTip": "servisna knjiga\\Prikaz servisa.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:33:37.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Servis.cs",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Servis.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Servis.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Servis.cs",
+              "RelativeToolTip": "servisna knjiga\\Servis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:17:12.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Admin.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Admin.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Admin.cs",
+              "RelativeToolTip": "servisna knjiga\\Admin.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwFEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:07:09.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Statistika status.cs",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Statistika status.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Statistika status.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Statistika status.cs",
+              "RelativeToolTip": "servisna knjiga\\Statistika status.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADgvxoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:49:05.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Prikaz servisa.resx",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Prikaz servisa.resx",
+              "RelativeDocumentMoniker": "servisna knjiga\\Prikaz servisa.resx",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Prikaz servisa.resx",
+              "RelativeToolTip": "servisna knjiga\\Prikaz servisa.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-05T18:27:34.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Program.cs",
+              "RelativeDocumentMoniker": "servisna knjiga\\Program.cs",
+              "ToolTip": "C:\\Users\\emanuela.vrgo\u010D\\source\\repos\\servisna knjiga\\servisna knjiga\\Program.cs",
+              "RelativeToolTip": "servisna knjiga\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:55:59.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
